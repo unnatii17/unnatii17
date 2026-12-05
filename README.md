@@ -47,6 +47,15 @@
   <img src="assets/certifications.svg" width="100%" alt="Certifications"/>
 </p>
 
+## 🔥 Live Activity <sub>(auto-updates daily)</sub>
+
+<p align="center">
+  <img src="assets/commit-graph.svg" width="100%" alt="Commit activity"/>
+</p>
+<p align="center">
+  <img src="assets/activity-stats.svg" width="100%" alt="Live GitHub stats"/>
+</p>
+
 ## 📊 GitHub, Live
 
 <p align="center">
